@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07",
+  "generated_at": "2026-12-08",
   "weeks": [
     {
       "year": 2026,
@@ -99,7 +99,7 @@
             "teacher": "MSO33",
             "room": "",
             "day_of_week": 2,
-            "time_start": "17:00",
+            "time_start": "16:00",
             "time_end": "18:00"
           },
           {
@@ -107,7 +107,7 @@
             "teacher": "UDA08,BSJ03,MGR36,OMA03,MLE06,VOS02,LLA01,CEK02",
             "room": "",
             "day_of_week": 2,
-            "time_start": "17:00",
+            "time_start": "16:00",
             "time_end": "18:00"
           },
           {
