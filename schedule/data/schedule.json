@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17",
+  "generated_at": "2026-12-18",
   "weeks": [
     {
       "year": 2026,
@@ -240,22 +240,6 @@
           }
         ],
         "2026-W52": [
-          {
-            "subject": "NATU1B00X",
-            "teacher": "HKA15",
-            "room": "219",
-            "day_of_week": 1,
-            "time_start": "09:50",
-            "time_end": "11:05"
-          },
-          {
-            "subject": "Lunch",
-            "teacher": "",
-            "room": "",
-            "day_of_week": 1,
-            "time_start": "11:15",
-            "time_end": "11:55"
-          },
           {
             "subject": "Dodgeball",
             "teacher": "",
