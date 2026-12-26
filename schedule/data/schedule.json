@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-25",
+  "generated_at": "2026-12-26",
   "weeks": [
-    {
-      "year": 2026,
-      "week": 52,
-      "start_date": "2026-12-21",
-      "end_date": "2026-12-25"
-    },
     {
       "year": 2026,
       "week": 53,
       "start_date": "2026-12-28",
       "end_date": "2027-01-01"
+    },
+    {
+      "year": 2027,
+      "week": 1,
+      "start_date": "2027-01-04",
+      "end_date": "2027-01-08"
     }
   ],
   "schools": [
@@ -21,79 +21,10 @@
       "class": "ES26ESM",
       "slug": "lugnetgymnasiet-es26esm",
       "weeks": {
-        "2026-W52": [
-          {
-            "subject": "Dodgeball",
-            "teacher": "",
-            "room": "",
-            "day_of_week": 1,
-            "time_start": "13:00",
-            "time_end": "17:00"
-          },
-          {
-            "subject": "Julavslutning med klassen",
-            "teacher": "",
-            "room": "",
-            "day_of_week": 2,
-            "time_start": "08:30",
-            "time_end": "12:00"
-          },
-          {
-            "subject": "Studiestuga",
-            "teacher": "MSO33",
-            "room": "",
-            "day_of_week": 2,
-            "time_start": "16:00",
-            "time_end": "18:00"
-          }
-        ],
-        "2026-W53": []
+        "2026-W53": [],
+        "2027-W01": []
       },
       "lunch": {
-        "2026-W52": {
-          "1": [
-            {
-              "name": "Potatisbullar med lingonsylt och rödbetshummus",
-              "vegetarian": true
-            },
-            {
-              "name": "Blodpudding med lingonsylt",
-              "vegetarian": false
-            }
-          ],
-          "2": [
-            {
-              "name": "Spagetti och sojafärssås",
-              "vegetarian": true
-            },
-            {
-              "name": "Spagetti och köttfärssås",
-              "vegetarian": false
-            }
-          ],
-          "3": [
-            {
-              "name": "Kikärtsbiff med potatis och kall sås med vitlök",
-              "vegetarian": true
-            },
-            {
-              "name": "Hokipanett med potatis och kall sås med citron och dill",
-              "vegetarian": false
-            }
-          ],
-          "4": [
-            {
-              "name": "Julafton",
-              "vegetarian": false
-            }
-          ],
-          "5": [
-            {
-              "name": "Juldagen",
-              "vegetarian": false
-            }
-          ]
-        },
         "2026-W53": {
           "1": [
             {
@@ -137,6 +68,54 @@
               "vegetarian": false
             }
           ]
+        },
+        "2027-W01": {
+          "1": [
+            {
+              "name": "Morotsbiff med potatis och remouladsås",
+              "vegetarian": true
+            },
+            {
+              "name": "Alaska polloc med potatis och remouladsås",
+              "vegetarian": false
+            }
+          ],
+          "2": [
+            {
+              "name": "Pasta och Klimatsmart Bolognese",
+              "vegetarian": true
+            },
+            {
+              "name": "Pasta och Tomatsås med basilika, oliver och rostade kikärtor",
+              "vegetarian": true
+            }
+          ],
+          "3": [
+            {
+              "name": "Trettondagen",
+              "vegetarian": false
+            }
+          ],
+          "4": [
+            {
+              "name": "Wraps med vegofärsfyllning och bulgur",
+              "vegetarian": true
+            },
+            {
+              "name": "Karibisk böngryta och bulgur",
+              "vegetarian": true
+            }
+          ],
+          "5": [
+            {
+              "name": "Pasta och Stroganoff vego",
+              "vegetarian": true
+            },
+            {
+              "name": "Pasta och Korv stroganoff",
+              "vegetarian": false
+            }
+          ]
         }
       },
       "lunch_note": "Varje dag serveras även grönsaksbuffé, bröd, mjölk och vatten. Smaklig måltid!\r\nMed reservation för eventuella ändringar."
@@ -147,66 +126,10 @@
       "class": "TuS-5-26",
       "slug": "tunets-skola-tus-5-26",
       "weeks": {
-        "2026-W52": [],
-        "2026-W53": []
+        "2026-W53": [],
+        "2027-W01": []
       },
       "lunch": {
-        "2026-W52": {
-          "1": [
-            {
-              "name": "Alt 1: Kebabgryta med kokt ris eller bulgur",
-              "vegetarian": false
-            },
-            {
-              "name": "Alt 2: Kebabkryddad veggryta med ris eller bulgur",
-              "vegetarian": false
-            }
-          ],
-          "2": [
-            {
-              "name": "Alt 1: Kökets nyhet",
-              "vegetarian": false
-            },
-            {
-              "name": "Alt 1*: Potatisbullar eller blodpudding med valfri sylt",
-              "vegetarian": false
-            },
-            {
-              "name": "Alt 2: Nudelsallad",
-              "vegetarian": false
-            }
-          ],
-          "3": [
-            {
-              "name": "Alt 1: Elevens val",
-              "vegetarian": false
-            },
-            {
-              "name": "Alt 2: Elevens val",
-              "vegetarian": false
-            }
-          ],
-          "4": [
-            {
-              "name": "Alt 1: Kryddig färssoppa med mjukt bröd och ost",
-              "vegetarian": false
-            },
-            {
-              "name": "Alt 2: Kökets valfria soppa med mjukt bröd och pålägg",
-              "vegetarian": false
-            }
-          ],
-          "5": [
-            {
-              "name": "Alt 1: Vegetarisk buffé med bröd",
-              "vegetarian": false
-            },
-            {
-              "name": "Alt 2: Vegetarisk buffé med bröd",
-              "vegetarian": false
-            }
-          ]
-        },
         "2026-W53": {
           "1": [
             {
@@ -259,6 +182,62 @@
             },
             {
               "name": "Alt 2: Stekt vegetarisk schnitzel med dressing, klyftpotatis och bröd",
+              "vegetarian": false
+            }
+          ]
+        },
+        "2027-W01": {
+          "1": [
+            {
+              "name": "Alt 1: Pastasås med rökt kyckling ",
+              "vegetarian": false
+            },
+            {
+              "name": "Alt 2: Vegfärs med pasta",
+              "vegetarian": false
+            }
+          ],
+          "2": [
+            {
+              "name": "Alt 1: Kökets valfria fiskrätt",
+              "vegetarian": false
+            },
+            {
+              "name": "Alt 1*: Potatisbullar eller blodpudding med valfri sylt",
+              "vegetarian": false
+            },
+            {
+              "name": "Alt 2: Kökets valfria gröna rätt ",
+              "vegetarian": false
+            }
+          ],
+          "3": [
+            {
+              "name": "Alt 1: Pannkaka med sylt",
+              "vegetarian": false
+            },
+            {
+              "name": "Alt 2: Husets gröna pastagratäng",
+              "vegetarian": false
+            }
+          ],
+          "4": [
+            {
+              "name": "Alt 1: Italiensk tomatsoppa med frötopping, bröd och ost",
+              "vegetarian": false
+            },
+            {
+              "name": "Alt 2: Kökets valfria soppa med mjukt bröd och pålägg",
+              "vegetarian": false
+            }
+          ],
+          "5": [
+            {
+              "name": "Alt 1: Chili con carne med ris eller bulgur ",
+              "vegetarian": false
+            },
+            {
+              "name": "Alt 2: Chili sin carne med ris eller bulgur",
               "vegetarian": false
             }
           ]
